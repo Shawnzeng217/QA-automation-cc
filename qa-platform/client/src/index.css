@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hilton-blue: #002F61;
+  --color-hilton-offwhite: #F0E9E6;
+  --color-hilton-white: #FFFFFF;
+  --color-hilton-black: #000000;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-hilton-offwhite text-hilton-black;
+  }
+}
+
+/* Custom scrollbar for a premium look */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-hilton-offwhite;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-hilton-blue/20 rounded-full;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  @apply bg-hilton-blue/40;
+}

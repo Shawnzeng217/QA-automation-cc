@@ -1,0 +1,703 @@
+ref,Location,Section,Requirement,Description,Implement Notes,Data layer
+1,????,Home Page,Track every time user opens the Home Page,Triggered on China LLS Home Page load. ,DCR: _satellite.track('brand_page') ,"<script type = ""text/javascript"" >
+var digitalData = {
+    global: {
+        page: {
+            language: ""zh-CN"", // or zh-HK
+            brandCode: ""HI"", // change accordingly
+            primaryCategory: ""Home"",
+            pageType: ""Home"",
+            siteName: ""HiltonChina"",
+            version: ""index""
+        }
+    }
+};
+</script>"
+2,??????????,Navigation Pane,Track clicks of top tags,Triggered when clicking Top Destination / Brand Explorer / New Opening / Member Benefit / APP Download.,"DCR: _satellite.track('brand_click')
+Use lowercase + underscores for IDs
+
+ex. {dynamic}
+
+top_destinations
+
+brand_explorer
+
+new_openings
+
+member_benefits
+
+app_download
+
+
+
+Also, alter the pageType, primaryCategory, version accordingly if clicked on other pages (Search Details, Hotel Details, etc)
+
+
+
+E.g. Home Page
+
+pageType: Home
+
+primaryCategory: Home
+
+version: index
+
+Search Result
+
+pageType: Search Results
+
+primaryCategory: Search
+
+version: search_results
+
+Members benefit
+
+pageType: Benefit
+
+primaryCategory: Honors
+
+version: Benefits
+
+Campaign
+
+pageType: Campaign
+
+primaryCategory: Offer
+
+version: {dynamic}
+
+Hotel Detail
+
+pageType: Property
+
+primaryCategory: Hotel
+
+version: Hotel","<script type=""text/javascript"">
+var digitalData = {
+    click: {
+        clickID: ""Navigator > btn_{dynamic}""  // unique clickID necessary for Launch
+    },
+    global: {
+        page: {
+            language: ""zh-CN"", // or zh-HK
+            brandCode: ""HI"", // change accordingly
+            primaryCategory: ""Home"",
+            pageType: ""Home"",
+            siteName: ""HiltonChina"",
+            version: ""index""
+        }
+    }
+};
+</script>"
+3,????????????,Home Page,Track clicks of Home Page Banner,Triggered when clicking banner items (after page load).,DCR: _satellite.track('brand_click'),"<<script type=""text/javascript"">
+var digitalData = {
+    click:{
+        clickID: ""btn_Banner""
+    },
+    global: {
+        page: {
+            language: ""zh-CN"",        // from page.pageInfo.language OR category.subSection prefix
+            brandCode: ""HI"",          // from page.category.brand
+            primaryCategory: ""Home"",  // from page.category.primaryCategory
+            pageType: ""Home"",         // from page.pageInfo.pageType
+            siteName: ""HiltonChina"",  // from page.category.siteName
+            version: ""index""          // from category.subSection ""zh-CN:index"" -> ""index""
+        }
+    }
+};
+</script>"
+4,????????????????????????,Home Page,"Track click on Home Page ""Search Hotel"" Button",Triggered when clicking Search.,DCR: _satellite.track('brand_click'),"<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Search hotel""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};
+</script>"
+5,????????????????????,Home Page,"Track click on show more member benefit ""Detailed Benefit""",Triggered when clicking more benefit.,DCR: _satellite.track('brand_click'),"<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Honors benefit""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};
+</script>"
+6,????????????????????,Home Page,Track click on member enroll on homepage,Triggered when clicking ??Become Member??.,"DCR: _satellite.track('brand_click')
+Use provided label: Home > btn_Enroll","<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Enroll"" 
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};
+</script>"
+7,??????????????????????????,Home Page,Track click on the campaign gallery on homepage,Triggered when clicking a specific campaign item.,DCR:_satellite.track('brand_click'),"<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Campaign gallery""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};
+</script>"
+8,"??????????????????????
+??????????????????????????",Home Page,Track click on explore selection of top destination in top destination home page gallery,Triggered when clicking Explore Destination.,DCR:_satellite.track('brand_click'),"<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Top destination : Location""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};
+</script>"
+9,"??????????????????????
+??????????????????",Home Page,Track click on specific item in the Top Destination home page gallery?,Triggered when clicking a specific destination item.,"DCR:_satellite.track('brand_click')
+Include destination.code (e.g., CTYHOCN or campaign code)","<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Top destination : Card""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // eg. SHAWAWA, if not property, skip this
+    }
+  }
+};
+</script>"
+10,"??????????????????????
+??????????????????????????????????",Home Page,Track click on explore more in the Top Destination home page gallery?,Triggered when clicking Explore more.,DCR:_satellite.track('brand_click'),"<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Top destination : More""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};
+</script>"
+11,????????????????????????,Home Page,Track click on specific item of Travel Inspiration on Home Page,Triggered when clicking a Travel Inspiration link.,DCR:_satellite.track('brand_click'),"<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Travel inspiration""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};
+</script>"
+12,"????????????????
+????????????????????????????????????",Home Page,Track click of the specific item in New Opening Gallery on Home Page,Triggered when clicking ??check details?? on a hotel card.,DCR:_satellite.track('brand_click'),"<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_New openings : Hotel card""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}""
+    }
+  }
+};
+</script>"
+13,"????????????????
+????????????????????????????????",Home Page,Track click of explore more in New Opening Gallery on Home Page,Triggered when clicking Explore more in New Opening gallery.,"DCR:_satellite.track('brand_click')
+Use Home > btn_New openings : Explore as click ID","<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_New openings : Explore""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};
+</script>"
+14,??????????????????????,Home Page,Track click of wedding card on Home Page,Triggered when clicking Wedding card on Home.,"DCR:_satellite.track('brand_click')
+Use Home > btn_Wedding as the click ID;","<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Wedding""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};"
+15,??????????????????????,Home Page,Track click of event card on home page,Triggered when clicking Event card on Home.,"DCR:_satellite.track('brand_click')
+Use Home > btn_Event as the click ID;","<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Home > btn_Event""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Home"",
+      pageType: ""Home"",
+      siteName: ""HiltonChina"",
+      version: ""index""
+    }
+  }
+};
+</script>"
+16,"????????????????????????https://lls-uat.hilton.com.cn/zh-cn/search?keyword=%E4%B8%8A%E6%B5%B7??
+????????????????????????????",Search List,Track clicks of search hotel in Search List,Triggered when clicking Search.,"DCR: _satellite.track('search_click')
+For page, DCR is_satellite.track('{search_page}')
+
+
+Note: we might add search data in Phase II
+
+
+
+Sample code as follows:
+  search: {
+    searchCity: ""Shanghai"",
+    searchState: ""Shanghai"", // blank if none
+    searchCountry: ""CN"",
+    searchDate: ""05172023:05242023:05272023:3:7"", // current:arrival:departure:nights:daysAhead
+    searchDetails: ""rm:2|ad:2|ch:0|arp"",      // criteria codes only (no default currency)
+    propertyResults: 128, // TOTAL results across all pages
+    searchResultList: ""aexmvhx,lftslhx,aexmdht,aexlahx,lftlahx,btrpahx,..."" // first 20 CTYHOCN in order
+  }","<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Search Results > btn_Search_hotel""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Search"",
+      pageType: ""Search Results"",
+      siteName: ""HiltonChina"",
+      version: ""search_results""
+
+      pageDetail1:"""" // If nothing, do NOT return this
+    }
+  }
+};
+</script>"
+17,"??https://lls-uat.hilton.com.cn/zh-cn/search?keyword=%E4%B8%8A%E6%B5%B7??
+??????????????????????",Search List,Track clicks of member enroll in Search List,Triggered when clicking ??Become Member??.,DCR:_satellite.track('search_click'),"Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Search Results > btn_Enroll"" 
+  },
+  page: {
+    category: {
+      brand: ""HI"",
+      primaryCategory: ""Search"",
+      siteName: ""HiltonChina"",
+      subCategory: ""zh-CN:search_results""
+    },
+    pageInfo: {
+      language: ""zh-CN"",    // or zh-HK
+      pageType: ""Search Results"",
+      pageName: ""HiltonChina:zh-CN:search_results"",
+      pageDetail1: """"
+    }
+  }
+};
+</script>"
+18,"??https://lls-uat.hilton.com.cn/zh-cn/search?keyword=%E4%B8%8A%E6%B5%B7??
+??????????????????????",Search List,Track clicks of Hotel Details on Search List,Triggered when clicking ??check details?? on a hotel card.,DCR:_satellite.track('search_click'),"Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Search Results > btn_Hotel""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Search"",
+      pageType: ""Search Results"",
+      siteName: ""HiltonChina"",
+      version: ""search_results""
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}""
+    }
+  }
+};
+</script>"
+19,https://lls-uat.hilton.com.cn/zh-cn/campaign/destination,Campaign Page,Track every time user opens Campaign Page,Triggered when opened campaign page,"DCR:_satellite.track('brand_page??)
+Dynamic campaign name in pageDetail1, eg. new-openings","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Offer"",
+      pageType: ""Campaign"",
+      siteName: ""HiltonChina"",
+      version: ""Campaign"",
+      pageDetail1: ""{Dynamic}"" // Campaign Name
+    }
+  }
+};
+</script>"
+20,https://lls-uat.hilton.com.cn/zh-cn/member-benefits,Member Benefit,Track every time user opens Honors Benefit Page,Triggered when opened member benefits page,DCR: _satellite.track('honors_page'),"Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Honors"",
+      pageType: ""Benefits"",
+      siteName: ""HiltonChina"",
+      version: ""Benefits""
+    }
+  }
+};
+</script>"
+21,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,?Hotel Detail,Track every time user opens the Hotel Detail Page,Triggered on China LLS Hotel Detail Page loads,DCR: _satellite.track('property page'),"Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""HI"",
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel""
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" //e.g. SHAWAWA
+    }
+  }
+};
+</script>"
+22,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,?Hotel Detail?,Track click on member enroll on hotel detail page,Triggered when clicking ??Become Member??.,"DCR: _satellite.track('property_click')
+Track click: Hotel Detail > btn_Enroll","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_Enroll""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"", // or zh-HK
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel"",
+      pageDetail1: """" // if nothing do NOT return this
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // CTYHOCN is dynamic, e.g., SHASHHI or JKTDIDI
+    }
+  }
+};
+</script>"
+23,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,?Hotel Detail?,Track clicks of hotel guide tiles,"Overview, Special Offers, Transportation Guide, Dining, Facilities, Meetings & Banquets, Policies","DCR: _satellite.track('property_click')
+Track click: 
+Hotel Detail : Guide > {Dynamic}
+Tile List:
+Overview
+Special Offers
+Transportation Guide
+Dining, Facilities
+Meetings & Banquets
+Policies","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_Guide : {Dynamic}"" // dynamic with the click: Overview, Special Offers, Transportation Guide, Dining, Facilities, Meetings & Banquets, Policies
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel"",
+      pageDetail1: """" // if nothing do NOT return this
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // sample JKTDIDI
+    }
+  }
+};
+</script>"
+24,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,??Hotel Detail,Track click on pictures or view detail btn at the top of hotel detail page,Triggered when clicking on pictures or view detail btn at the top of hotel detail page,"DCR: _satellite.track('property_click')
+Track click: Hotel Detail > btn_Gallery","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_Gallery""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel"",
+      pageDetail1: """" // if nothing do NOT return this
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // CTYHOCN is dynamic, e.g., SHASHHI
+    }
+  }
+};
+</script>"
+25,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,??Hotel Detail,Track click on ????????,Triggered when clicking on ???????? room detail,"DCR:  _satellite.track('property_click')
+Track click: Hotel Detail > btn_Room detail","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_Room detail""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel"",
+      pageDetail1: """" // if nothing do NOT return this
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // sample JKTDIDI
+    }
+  }
+};
+</script>"
+26,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,??Hotel Detail,Track click on book now ????????,Triggered when clicking on btn ???????? book now on hotel detail page or room detail page,"DCR:  _satellite.track('property_click')
+Track click: Hotel Detail > btn_Book","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_Book""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel"",
+      pageDetail1: """" // if nothing do NOT return this
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // sample JKTDIDI
+    }
+  }
+};
+</script>"
+27,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,??Hotel Detail,Track click on view rate plan?,Triggered when clicking on btn ???????? view rate plan,"DCR:  _satellite.track('property_click')
+Track click: Hotel Detail > btn_Rate plan","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_Rate plan""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel"",
+      pageDetail1: """" // if nothing do NOT return this
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // sample JKTDIDI
+    }
+  }
+};
+</script>"
+28,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,??Hotel Detail,Track click on F&B,Triggered when clicking on cards on F&B section,"DCR:  _satellite.track('property_click')
+Track click: Hotel Detail > btn_F&B","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_F&B""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel""
+      // pageDetail1: """" // if nothing do NOT return this
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // sample JKTDIDI; CTYHOCN is dynamic, eg. SHASHHI
+    }
+  }
+};
+</script>"
+29,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,?Hotel Detail,Track click on facilities????????,Triggered when clicking on hotel facility card,"DCR:  _satellite.track('property_click')
+Track click: Hotel Detail > btn_Facilities","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_Facilities""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel""
+      // pageDetail1: """" // if nothing do NOT return this
+      // legacy pageName was: ""HiltonChina:zh-CN:Hotel:{CTYHOCN}"" // CTYHOCN is dynamic, eg. SHASHHI
+      // legacy subsection was: ""zh-CN:Hotel""
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // sample JKTDIDI; CTYHOCN is dynamic, eg. SHASHHI
+    }
+  }
+};
+</script>"
+30,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,?Hotel Detail,Track click on wedding ???? button on hotel detail page,Triggered when clicking on wedding detail on hotel detail page,"DCR:  _satellite.track('property_click')
+Track click: Hotel Detail > btn_Wedding","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_Wedding""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel""
+      // pageDetail1: """" // if nothing do NOT return this
+      // legacy pageName was: ""HiltonChina:zh-CN:Hotel:{CTYHOCN}"" // CTYHOCN is dynamic, eg. SHASHHI
+      // legacy subsection was: ""zh-CN:Hotel""
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // sample JKTDIDI; CTYHOCN is dynamic, eg. SHASHHI
+    }
+  }
+};
+</script>"
+31,https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA,?Hotel Detail,Track click on event button on hotel detail page,Triggered when clicking on event detail on hotel detail page,"DCR: _satellite.track('property_click')
+Track click: Hotel Detail > btn_Event","Data Layer 
+<script type=""text/javascript"">
+var digitalData = {
+  click: {
+    clickID: ""Hotel Detail > btn_Event""
+  },
+  global: {
+    page: {
+      language: ""zh-CN"",
+      brandCode: ""{Hotel Brand}"", // will be dynamic based on hotel brand
+      primaryCategory: ""Hotel"",
+      pageType: ""Property"",
+      siteName: ""HiltonChina"",
+      version: ""Hotel""
+      // pageDetail1: """" // if nothing do NOT return this
+      // legacy pageName was: ""HiltonChina:zh-CN:Hotel:{CTYHOCN}"" // CTYHOCN is dynamic, eg. SHASHHI
+      // legacy subsection was: ""zh-CN:Hotel""
+    },
+    property: {
+      propertyCode: ""{CTYHOCN}"" // sample JKTDIDI; CTYHOCN is dynamic, eg. SHASHHI
+    }
+  }
+};
+</script>"

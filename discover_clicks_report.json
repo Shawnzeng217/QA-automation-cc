@@ -1,0 +1,1349 @@
+{
+  "timestamp": "2026-03-13T07:29:53.009Z",
+  "csvSource": "C:\\Users\\szeng26\\OneDrive - Hilton\\Documents\\AI\\Github Copilot\\Web QA automation element\\lls_qa_element.csv",
+  "summary": {
+    "total": 31,
+    "passed": 6,
+    "failed": 2,
+    "notFound": 3,
+    "noClickID": 12,
+    "skipped": 8,
+    "errors": 0
+  },
+  "results": [
+    {
+      "ref": "1",
+      "section": "Home Page",
+      "requirement": "Track every time user opens the Home Page",
+      "description": "Triggered on China LLS Home Page load.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "page_load",
+      "status": "pass",
+      "reason": null,
+      "expectedClickID": null,
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "19",
+      "section": "Campaign Page",
+      "requirement": "Track every time user opens Campaign Page",
+      "description": "Triggered when opened campaign page",
+      "url": "",
+      "eventType": "page_load",
+      "status": "skip",
+      "reason": "无 URL",
+      "expectedClickID": null,
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [],
+      "aep": null
+    },
+    {
+      "ref": "20",
+      "section": "Member Benefit",
+      "requirement": "Track every time user opens Honors Benefit Page",
+      "description": "Triggered when opened member benefits page",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/member-benefits",
+      "eventType": "page_load",
+      "status": "pass",
+      "reason": null,
+      "expectedClickID": null,
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [],
+      "aep": {
+        "totalRequests": 13,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "21",
+      "section": "?Hotel Detail",
+      "requirement": "Track every time user opens the Hotel Detail Page",
+      "description": "Triggered on China LLS Hotel Detail Page loads",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA",
+      "eventType": "page_load",
+      "status": "pass",
+      "reason": null,
+      "expectedClickID": null,
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [],
+      "aep": {
+        "totalRequests": 5,
+        "pageViewRequests": 1,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "2",
+      "section": "Navigation Pane",
+      "requirement": "Track clicks of top tags",
+      "description": "Triggered when clicking Top Destination / Brand Explorer / New Opening / Member Benefit / APP Download.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Navigator > btn_{dynamic}",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": ".nav-link",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "A",
+        "id": null,
+        "className": "nav-link",
+        "text": "探索目的地",
+        "href": "https://lls-uat.hilton.com.cn/zh-cn/campaign/destination",
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 574,
+          "y": 33,
+          "w": 60,
+          "h": 22
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.pc-nav-bar:nth-child(1) > div.pc-header:nth-child(1) > div.header-content > div.nav-links:nth-child(1) > a.nav-link:nth-child(1)",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".nav-link",
+          "source": "class列(class)"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "Top Destination / Brand Explorer / New Opening / Member Benefit / APP Download",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "3",
+      "section": "Home Page",
+      "requirement": "Track clicks of Home Page Banner",
+      "description": "Triggered when clicking banner items (after page load).",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "pass",
+      "reason": null,
+      "expectedClickID": "btn_Banner",
+      "actualClickID": "btn_Banner",
+      "captureSource": "setter.digitalData",
+      "matchedBy": {
+        "type": "css",
+        "selector": ".hero-carousel-img",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "IMG",
+        "id": null,
+        "className": "hero-carousel-img",
+        "text": "",
+        "href": null,
+        "ariaLabel": null,
+        "alt": "住对了，就都对了",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 1585,
+          "h": 917
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > section.hero-section.banner-section > div.hero-carousel-wrapper:nth-child(1) > div.van-swipe.hero-carousel:nth-child(1) > div.van-swipe__track > div.van-swipe-item:nth-child(1) > img.hero-carousel-img",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".hero-carousel-img",
+          "source": "class列(class)"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "banner items (after page load)",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "4",
+      "section": "Home Page",
+      "requirement": "Track click on Home Page \"Search Hotel\" Button",
+      "description": "Triggered when clicking Search.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "pass",
+      "reason": null,
+      "expectedClickID": "Home > btn_Search hotel",
+      "actualClickID": "Home > btn_Search hotel",
+      "captureSource": "setter.digitalData",
+      "matchedBy": {
+        "type": "css",
+        "selector": "button.search-button",
+        "source": "class列(tag.class)"
+      },
+      "element": {
+        "tag": "BUTTON",
+        "id": null,
+        "className": "search-button",
+        "text": "查找酒店",
+        "href": null,
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 1150,
+          "y": 776,
+          "w": 178,
+          "h": 48
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > section.hero-section.banner-section > div.search-section:nth-child(2) > div.search-hero-section > div.pc-nav-bar.is-sticky > div.search-form:nth-child(2) > div.search-content > div.filed-end:nth-child(3) > button.search-button",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": "button.search-button",
+          "source": "class列(tag.class)"
+        },
+        {
+          "type": "text",
+          "text": "查找酒店",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "Search",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "5",
+      "section": "Home Page",
+      "requirement": "Track click on show more member benefit \"Detailed Benefit\"",
+      "description": "Triggered when clicking more benefit.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_Honors benefit",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": ".more-link",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "A",
+        "id": null,
+        "className": "more-link",
+        "text": "更多权益",
+        "href": "https://lls-uat.hilton.com.cn/zh-cn/member-benefits",
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 591,
+          "y": 723,
+          "w": 56,
+          "h": 16
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > section.membership-benefits-pc.section-wrapper-box-pc:nth-child(1) > div.benefits-content > div.benefits-header:nth-child(1) > div.header-text:nth-child(1) > div.header-text-content > a.more-link",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".more-link",
+          "source": "class列(class)"
+        },
+        {
+          "type": "text",
+          "text": "更多权益",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "more benefit",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "6",
+      "section": "Home Page",
+      "requirement": "Track click on member enroll on homepage",
+      "description": "Triggered when clicking “Become Member”.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_Enroll",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": ".join-button",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "A",
+        "id": null,
+        "className": "join-button",
+        "text": "成为会员",
+        "href": "https://www.hilton.com/zh-hans/hilton-honors/join/",
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 571,
+          "y": 779,
+          "w": 56,
+          "h": 16
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > section.membership-benefits-pc.section-wrapper-box-pc:nth-child(1) > div.benefits-content > div.benefits-header:nth-child(1) > div.benefits-footer.join-button-back:nth-child(2) > a.join-button",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".join-button",
+          "source": "class列(class)"
+        },
+        {
+          "type": "text",
+          "text": "成为会员",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "“Become Member”",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "7",
+      "section": "Home Page",
+      "requirement": "Track click on the campaign gallery on homepage",
+      "description": "Triggered when clicking a specific campaign item.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_Campaign gallery",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": ".offer-card-wrapper",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "DIV",
+        "id": null,
+        "className": "offer-card-wrapper",
+        "text": "会员尊享畅享低至75折餐饮优惠*赏味此刻 会员臻享了解详情",
+        "href": null,
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 232,
+          "y": 1013,
+          "w": 352,
+          "h": 506
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > section.exclusive-offers-section:nth-child(2) > div.section-container > div.offers-carousel-wrapper.section-wrapper-box-pc > div.offers-carousel-wrapper-main > div.offers-scroll-container > div.offers-group > div.offer-card-wrapper:nth-child(1)",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".offer-card-wrapper",
+          "source": "class列(class)"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "specific campaign item",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "8",
+      "section": "Home Page",
+      "requirement": "Track click on explore selection of top destination in top destination home page gallery",
+      "description": "Triggered when clicking Explore Destination.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_Top destination : Location",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": ".explore-button",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "A",
+        "id": null,
+        "className": "explore-button",
+        "text": "探索上海",
+        "href": "https://lls-uat.hilton.com.cn/zh-cn/locations/china/shanghai-shanghai",
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 232,
+          "y": 2098,
+          "w": 188,
+          "h": 44
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > div.city-showcase-panel:nth-child(1) > div.panel-content:nth-child(2) > div.cityContent.section-wrapper-boxL-pc.city-content-active:nth-child(2) > div.city-info:nth-child(1) > a.explore-button:nth-child(1)",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".explore-button",
+          "source": "class列(class)"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "Explore Destination",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "9",
+      "section": "Home Page",
+      "requirement": "Track click on specific item in the Top Destination home page gallery",
+      "description": "Triggered when clicking a specific destination item.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_Top destination : Card",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": ".hotel-card",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "ARTICLE",
+        "id": null,
+        "className": "hotel-card card-source-pc",
+        "text": "上海外滩华尔道夫酒店地处外滩二号，位于外滩核心地带",
+        "href": null,
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 732,
+          "y": 1910,
+          "w": 286,
+          "h": 332
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > div.city-showcase-panel:nth-child(1) > div.panel-content:nth-child(2) > div.cityContent.section-wrapper-boxL-pc.city-content-active:nth-child(2) > div.card-list-wrapper:nth-child(2) > div.card-list:nth-child(1) > article.hotel-card.card-source-pc:nth-child(1)",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".hotel-card",
+          "source": "class列(class)"
+        },
+        {
+          "type": "css",
+          "selector": ".card-source-pc",
+          "source": "class列(class)"
+        },
+        {
+          "type": "css",
+          "selector": ".hotel-card.card-source-pc",
+          "source": "class列(组合)"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "specific destination item",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "10",
+      "section": "Home Page",
+      "requirement": "Track click on explore more in the Top Destination home page gallery",
+      "description": "Triggered when clicking Explore more.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_Top destination : More",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": "a.more-link",
+        "source": "class列(tag.class)"
+      },
+      "element": {
+        "tag": "A",
+        "id": null,
+        "className": "more-link",
+        "text": "更多权益",
+        "href": "https://lls-uat.hilton.com.cn/zh-cn/member-benefits",
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 591,
+          "y": 723,
+          "w": 56,
+          "h": 16
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > section.membership-benefits-pc.section-wrapper-box-pc:nth-child(1) > div.benefits-content > div.benefits-header:nth-child(1) > div.header-text:nth-child(1) > div.header-text-content > a.more-link",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": "a.more-link",
+          "source": "class列(tag.class)"
+        },
+        {
+          "type": "text",
+          "text": "探索更多目的地",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "Explore more",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "11",
+      "section": "Home Page",
+      "requirement": "Track click on specific item of Travel Inspiration on Home Page",
+      "description": "Triggered when clicking a Travel Inspiration link.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "not_found",
+      "reason": "所有策略均未匹配到元素",
+      "expectedClickID": "Home > btn_Travel inspiration",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "css",
+          "selector": "card-content.content-visibal",
+          "source": "class列(tag.class)"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "Travel Inspiration link",
+          "source": "Description推断"
+        }
+      ],
+      "aep": null
+    },
+    {
+      "ref": "12",
+      "section": "Home Page",
+      "requirement": "Track click of the specific item in New Opening Gallery on Home Page",
+      "description": "Triggered when clicking “check details” on a hotel card.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_New openings : Hotel card",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": "a.button.detail-button",
+        "source": "class列(tag.class)"
+      },
+      "element": {
+        "tag": "A",
+        "id": null,
+        "className": "button detail-button",
+        "text": "查看详情",
+        "href": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SYXYBHX",
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 499,
+          "y": 3739,
+          "w": 98,
+          "h": 36
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > section.new-hotels-section:nth-child(3) > div.section-container > div.hotels-scroll-wrapper.section-wrapper-boxL-pc:nth-child(1) > div.hotels-scroll-container > div.hotels-scroll-content > div.hotels-list-horizontal > div.first-card-wrapper-horizontal:nth-child(1) > div.hotel-card.card-source-app > div.hotel-info:nth-child(2) > div.hotel-footer:nth-child(3) > div.btn-box > a.button.detail-button:nth-child(1)",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": "a.button.detail-button",
+          "source": "class列(tag.class)"
+        },
+        {
+          "type": "text",
+          "text": "查看详情",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "“check details”",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "13",
+      "section": "Home Page",
+      "requirement": "Track click of explore more in New Opening Gallery on Home Page",
+      "description": "Triggered when clicking Explore more in New Opening gallery.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_New openings : Explore",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": "a.explore-button",
+        "source": "class列(tag.class)"
+      },
+      "element": {
+        "tag": "A",
+        "id": null,
+        "className": "explore-button",
+        "text": "探索上海",
+        "href": "https://lls-uat.hilton.com.cn/zh-cn/locations/china/shanghai-shanghai",
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 232,
+          "y": 2098,
+          "w": 188,
+          "h": 44
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > div.city-showcase-panel:nth-child(1) > div.panel-content:nth-child(2) > div.cityContent.section-wrapper-boxL-pc.city-content-active:nth-child(2) > div.city-info:nth-child(1) > a.explore-button:nth-child(1)",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": "a.explore-button",
+          "source": "class列(tag.class)"
+        },
+        {
+          "type": "css",
+          "selector": ".explore-button-pc",
+          "source": "class列(class)"
+        },
+        {
+          "type": "css",
+          "selector": ".explore-button-custom",
+          "source": "class列(class)"
+        },
+        {
+          "type": "css",
+          "selector": "a.explore-button.explore-button-pc.explore-button-custom",
+          "source": "class列(组合)"
+        },
+        {
+          "type": "text",
+          "text": "探索更多新酒店",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "Explore more",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "14",
+      "section": "Home Page",
+      "requirement": "Track click of wedding card on Home Page",
+      "description": "Triggered when clicking Wedding card on Home.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_Wedding",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": ".event-card",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "ARTICLE",
+        "id": null,
+        "className": "event-card",
+        "text": "婚礼开启婚礼的永恒序章",
+        "href": null,
+        "ariaLabel": "婚礼",
+        "alt": "婚礼",
+        "rect": {
+          "x": 616,
+          "y": 4083,
+          "w": 352,
+          "h": 496
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > section.meetings-events.section-wrapper-box-pc:nth-child(4) > div.meetings-events__content > div.horizontal-scroll.meetings-events__cards.draggable:nth-child(2) > div.scroll-content > article.event-card:nth-child(1)",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".event-card",
+          "source": "class列(class)"
+        },
+        {
+          "type": "text",
+          "text": "婚礼",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "Wedding card",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "15",
+      "section": "Home Page",
+      "requirement": "Track click of event card on home page",
+      "description": "Triggered when clicking Event card on Home.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Home > btn_Event",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "css",
+        "selector": ".event-card",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "ARTICLE",
+        "id": null,
+        "className": "event-card",
+        "text": "婚礼开启婚礼的永恒序章",
+        "href": null,
+        "ariaLabel": "婚礼",
+        "alt": "婚礼",
+        "rect": {
+          "x": 616,
+          "y": 4083,
+          "w": 352,
+          "h": 496
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > div.homeMain:nth-child(2) > section.meetings-events.section-wrapper-box-pc:nth-child(4) > div.meetings-events__content > div.horizontal-scroll.meetings-events__cards.draggable:nth-child(2) > div.scroll-content > article.event-card:nth-child(1)",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".event-card",
+          "source": "class列(class)"
+        },
+        {
+          "type": "text",
+          "text": "会议",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "Event card",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "16",
+      "section": "Search List",
+      "requirement": "Track clicks of search hotel in Search List",
+      "description": "Triggered when clicking Search.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/search?keyword=%E4%B8%8A%E6%B5%B7",
+      "eventType": "click",
+      "status": "mismatch",
+      "reason": null,
+      "expectedClickID": "Search Results > btn_Search_hotel",
+      "actualClickID": "Home > btn_Search hotel",
+      "captureSource": "satellite.track",
+      "matchedBy": {
+        "type": "css",
+        "selector": "button.search-button",
+        "source": "class列(tag.class)"
+      },
+      "element": {
+        "tag": "BUTTON",
+        "id": null,
+        "className": "search-button",
+        "text": "查找酒店",
+        "href": null,
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 1150,
+          "y": 476,
+          "w": 178,
+          "h": 48
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.home-pc > section.hero-section.banner-section > div.search-section:nth-child(2) > div.search-hero-section > div.pc-nav-bar.is-sticky > div.search-form:nth-child(2) > div.search-content > div.filed-end:nth-child(3) > button.search-button",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": "button.search-button",
+          "source": "class列(tag.class)"
+        },
+        {
+          "type": "text",
+          "text": "查找酒店",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "Search",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 4,
+        "pageViewRequests": 0,
+        "linkClickRequests": 1,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "17",
+      "section": "Search List",
+      "requirement": "Track clicks of member enroll in Search List",
+      "description": "Triggered when clicking “Become Member”.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/search?keyword=%E4%B8%8A%E6%B5%B7",
+      "eventType": "click",
+      "status": "pass",
+      "reason": null,
+      "expectedClickID": "Search Results > btn_Enroll",
+      "actualClickID": "Search Results > btn_Enroll",
+      "captureSource": "satellite.track",
+      "matchedBy": {
+        "type": "css",
+        "selector": ".join-button",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "SPAN",
+        "id": null,
+        "className": "join-button",
+        "text": "成为会员",
+        "href": null,
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 1276,
+          "y": 281,
+          "w": 56,
+          "h": 16
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.search-list-pc > section.search-controls.section-wrapper-box-pc > div.benefits-footer.join-button-back.benefits-footer-list:nth-child(2) > span.join-button",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".join-button",
+          "source": "class列(class)"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "“Become Member”",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "18",
+      "section": "Search List",
+      "requirement": "Track clicks of Hotel Details on Search List",
+      "description": "Triggered when clicking “check details” on a hotel card.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/search?keyword=%E4%B8%8A%E6%B5%B7",
+      "eventType": "click",
+      "status": "no_clickID",
+      "reason": "点击后未检测到 clickID",
+      "expectedClickID": "Search Results > btn_Hotel",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": {
+        "type": "text",
+        "text": "查看详情",
+        "source": "Name列"
+      },
+      "element": {
+        "tag": "A",
+        "id": null,
+        "className": "button detail-button",
+        "text": "查看详情",
+        "href": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAQTWA",
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 1116,
+          "y": 625,
+          "w": 98,
+          "h": 36
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.search-list-pc > section.search-controls.section-wrapper-box-pc > section.list-mode > div.list-scroll > div.hotel-card.card-source-pc:nth-child(1) > div.hotel-card-content:nth-child(2) > div.hotel-footer:nth-child(2) > div.btn-box:nth-child(2) > a.button.detail-button:nth-child(1)",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": "button.detail-button",
+          "source": "class列(tag.class)"
+        },
+        {
+          "type": "text",
+          "text": "查看详情",
+          "source": "Name列"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "“check details”",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "22",
+      "section": "?Hotel Detail?",
+      "requirement": "Track click on member enroll on hotel detail page",
+      "description": "Triggered when clicking “Become Member”.",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA",
+      "eventType": "click",
+      "status": "mismatch",
+      "reason": null,
+      "expectedClickID": "Hotel Detail > btn_Enroll",
+      "actualClickID": "Search Results > btn_Enroll",
+      "captureSource": "satellite.track",
+      "matchedBy": {
+        "type": "css",
+        "selector": ".join-button",
+        "source": "class列(class)"
+      },
+      "element": {
+        "tag": "SPAN",
+        "id": null,
+        "className": "join-button",
+        "text": "成为会员",
+        "href": null,
+        "ariaLabel": null,
+        "alt": null,
+        "rect": {
+          "x": 1276,
+          "y": 281,
+          "w": 56,
+          "h": 16
+        },
+        "selector": "#app > div.app-content > div.device-wrapper > div.pc-component-wrapper:nth-child(2) > div.search-list-pc > section.search-controls.section-wrapper-box-pc > div.benefits-footer.join-button-back.benefits-footer-list:nth-child(2) > span.join-button",
+        "visible": true
+      },
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".join-button",
+          "source": "class列(class)"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "“Become Member”",
+          "source": "Description推断"
+        }
+      ],
+      "aep": {
+        "totalRequests": 0,
+        "pageViewRequests": 0,
+        "linkClickRequests": 0,
+        "otherRequests": 0,
+        "duplicate": false
+      }
+    },
+    {
+      "ref": "23",
+      "section": "?Hotel Detail?",
+      "requirement": "Track clicks of hotel guide tiles",
+      "description": "Triggered when clicking \nOverview, Special Offers, Transportation Guide, Dining, Facilities, Meetings & Banquets, Policies",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA",
+      "eventType": "click",
+      "status": "not_found",
+      "reason": "所有策略均未匹配到元素",
+      "expectedClickID": "Hotel Detail > btn_Guide : {Dynamic}",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".hero-nav-item",
+          "source": "class列(class)"
+        }
+      ],
+      "aep": null
+    },
+    {
+      "ref": "24",
+      "section": "??Hotel Detail",
+      "requirement": "Track click on pictures or view detail btn at the top of hotel detail page",
+      "description": "Triggered when clicking on pictures or view detail btn at the top of hotel detail page",
+      "url": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA",
+      "eventType": "click",
+      "status": "not_found",
+      "reason": "所有策略均未匹配到元素",
+      "expectedClickID": "Hotel Detail > btn_Gallery",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "css",
+          "selector": ".img-view-button",
+          "source": "class列(class)"
+        },
+        {
+          "type": "desc_hint",
+          "hint": "pictures or view detail btn",
+          "source": "Description推断"
+        }
+      ],
+      "aep": null
+    },
+    {
+      "ref": "25",
+      "section": "??Hotel Detail",
+      "requirement": "Track click on 房型介绍",
+      "description": "Triggered when clicking on 房型介绍 room detail",
+      "url": "",
+      "eventType": "click",
+      "status": "skip",
+      "reason": "无 URL",
+      "expectedClickID": "Hotel Detail > btn_Room detail",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "desc_hint",
+          "hint": "房型介绍 room detail",
+          "source": "Description推断"
+        },
+        {
+          "type": "text",
+          "text": "房型介绍",
+          "source": "Description中文"
+        }
+      ],
+      "aep": null
+    },
+    {
+      "ref": "26",
+      "section": "??Hotel Detail",
+      "requirement": "Track click on book now 立即预订",
+      "description": "Triggered when clicking on btn 立即预订 book now on hotel detail page or room detail page",
+      "url": "",
+      "eventType": "click",
+      "status": "skip",
+      "reason": "无 URL",
+      "expectedClickID": "Hotel Detail > btn_Book",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "desc_hint",
+          "hint": "btn 立即预订 book now",
+          "source": "Description推断"
+        },
+        {
+          "type": "text",
+          "text": "立即预订",
+          "source": "Description中文"
+        }
+      ],
+      "aep": null
+    },
+    {
+      "ref": "27",
+      "section": "??Hotel Detail",
+      "requirement": "Track click on view rate plan",
+      "description": "Triggered when clicking on btn 查看房价 view rate plan",
+      "url": "",
+      "eventType": "click",
+      "status": "skip",
+      "reason": "无 URL",
+      "expectedClickID": "Hotel Detail > btn_Rate plan",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "desc_hint",
+          "hint": "btn 查看房价 view rate plan",
+          "source": "Description推断"
+        },
+        {
+          "type": "text",
+          "text": "查看房价",
+          "source": "Description中文"
+        }
+      ],
+      "aep": null
+    },
+    {
+      "ref": "28",
+      "section": "??Hotel Detail",
+      "requirement": "Track click on F&B",
+      "description": "Triggered when clicking on cards on F&B section",
+      "url": "",
+      "eventType": "click",
+      "status": "skip",
+      "reason": "无 URL",
+      "expectedClickID": "Hotel Detail > btn_F&B",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "desc_hint",
+          "hint": "cards",
+          "source": "Description推断"
+        }
+      ],
+      "aep": null
+    },
+    {
+      "ref": "29",
+      "section": "?Hotel Detail",
+      "requirement": "Track click on facilities酒店设施",
+      "description": "Triggered when clicking on hotel facility card",
+      "url": "",
+      "eventType": "click",
+      "status": "skip",
+      "reason": "无 URL",
+      "expectedClickID": "Hotel Detail > btn_Facilities",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "desc_hint",
+          "hint": "hotel facility card",
+          "source": "Description推断"
+        }
+      ],
+      "aep": null
+    },
+    {
+      "ref": "30",
+      "section": "?Hotel Detail",
+      "requirement": "Track click on wedding 婚宴 button on hotel detail page",
+      "description": "Triggered when clicking on wedding detail on hotel detail page",
+      "url": "",
+      "eventType": "click",
+      "status": "skip",
+      "reason": "无 URL",
+      "expectedClickID": "Hotel Detail > btn_Wedding",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "desc_hint",
+          "hint": "wedding detail",
+          "source": "Description推断"
+        }
+      ],
+      "aep": null
+    },
+    {
+      "ref": "31",
+      "section": "?Hotel Detail",
+      "requirement": "Track click on event button on hotel detail page",
+      "description": "Triggered when clicking on event detail on hotel detail page",
+      "url": "",
+      "eventType": "click",
+      "status": "skip",
+      "reason": "无 URL",
+      "expectedClickID": "Hotel Detail > btn_Event",
+      "actualClickID": null,
+      "captureSource": null,
+      "matchedBy": null,
+      "element": null,
+      "strategies": [
+        {
+          "type": "desc_hint",
+          "hint": "event detail",
+          "source": "Description推断"
+        }
+      ],
+      "aep": null
+    }
+  ]
+}

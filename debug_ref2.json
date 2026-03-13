@@ -1,0 +1,10 @@
+{
+  "ref": "2",
+  "location": "??????????",
+  "section": "Navigation Pane",
+  "requirement": "Track clicks of top tags",
+  "description": "Triggered when clicking Top Destination / Brand Explorer / New Opening / Member Benefit / APP Download.",
+  "implementNotes": "DCR: _satellite.track('brand_click')\nUse lowercase + underscores for IDs\n\nex. {dynamic}\n\ntop_destinations\n\nbrand_explorer\n\nnew_openings\n\nmember_benefits\n\napp_download\n\n\n\nAlso, alter the pageType, primaryCategory, version accordingly if clicked on other pages (Search Details, Hotel Details, etc)\n\n\n\nE.g. Home Page\n\npageType: Home\n\nprimaryCategory: Home\n\nversion: index\n\nSearch Result\n\npageType: Search Results\n\nprimaryCategory: Search\n\nversion: search_results\n\nMembers benefit\n\npageType: Benefit\n\nprimaryCategory: Honors\n\nversion: Benefits\n\nCampaign\n\npageType: Campaign\n\nprimaryCategory: Offer\n\nversion: {dynamic}\n\nHotel Detail\n\npageType: Property\n\nprimaryCategory: Hotel\n\nversion: Hotel",
+  "expectedDataLayerRaw": "<script type=\"text/javascript\">\nvar digitalData = {\n    click: {\n        clickID: \"Navigator > btn_{dynamic}\"  // unique clickID necessary for Launch\n    },\n    global: {\n        page: {\n            language: \"zh-CN\", // or zh-HK\n            brandCode: \"HI\", // change accordingly\n            primaryCategory: \"Home\",\n            pageType: \"Home\",\n            siteName: \"HiltonChina\",\n            version: \"index\"\n        }\n    }\n};\n</script>",
+  "expectedDataLayer": "{\n    click: {\n        clickID: \"Navigator > btn_{dynamic}\"  \n    },\n    global: {\n        page: {\n            language: \"zh-CN\", \n            brandCode: \"HI\", \n            primaryCategory: \"Home\",\n            pageType: \"Home\",\n            siteName: \"HiltonChina\",\n            version: \"index\"\n        }\n    }\n}"
+}
