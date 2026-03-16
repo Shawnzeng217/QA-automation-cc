@@ -1,0 +1,32 @@
+{
+  "ref": 1,
+  "eventType": "PAGEVIEW",
+  "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+  "captureMethod": "pageview_direct",
+  "digitalData": {
+    "global": {
+      "page": {
+        "language": "zh-CN",
+        "brandCode": "HI",
+        "primaryCategory": "Home",
+        "pageType": "Home",
+        "siteName": "HiltonChina",
+        "version": "index",
+        "attributes": {}
+      },
+      "property": {
+        "propertyCode": "",
+        "attributes": {}
+      }
+    },
+    "click": {
+      "clickID": ""
+    },
+    "event": [],
+    "component": [],
+    "user": [],
+    "product": []
+  },
+  "aepRequests": [],
+  "aepRequestCount": 0
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "ref": 4,
+    "section": "Home Page",
+    "requirement": "Track click on Home Page \"Search Hotel\" Button",
+    "description": "Triggered when clicking Search.",
+    "eventType": "CLICK",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": true,
+    "diffs": [
+      {
+        "path": "click.clickID",
+        "match": true,
+        "expected": "Home > btn_Search hotel",
+        "actual": "Home > btn_Search hotel",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.language",
+        "match": true,
+        "expected": "zh-CN",
+        "actual": "zh-CN",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.brandCode",
+        "match": true,
+        "expected": "HI",
+        "actual": "HI",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.primaryCategory",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.pageType",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.siteName",
+        "match": true,
+        "expected": "HiltonChina",
+        "actual": "HiltonChina",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.version",
+        "match": true,
+        "expected": "index",
+        "actual": "index",
+        "comment": "Match"
+      }
+    ],
+    "expected": {
+      "click": {
+        "clickID": "Home > btn_Search hotel"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "actual": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index",
+          "attributes": {}
+        },
+        "property": {
+          "propertyCode": "",
+          "attributes": {}
+        }
+      },
+      "click": {
+        "clickID": "Home > btn_Search hotel"
+      },
+      "event": [],
+      "component": [],
+      "user": [],
+      "product": [],
+      "performance": {
+        "dns": null,
+        "tcp": 688,
+        "request": 856.0999999940395,
+        "response": 1667.7000000178814,
+        "dom": 12.200000017881393,
+        "load": 0.4000000059604645,
+        "total": 5281.5999999940395,
+        "timestamp": "2026-03-14T13:54:38.891Z"
+      },
+      "tmp": {
+        "eventList": ""
+      },
+      "videoTracking": {
+        "milestones": [],
+        "plays": [],
+        "pauses": [],
+        "completes": []
+      }
+    },
+    "aepRequests": [
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2Fsearch&scrsrc=www.googletagmanager.com&rnd=1529105590.1773496479&dt=%E4%B8%8A%E6%B5%B7-%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%85%92%E5%BA%97%E9%9B%86%E5%9B%A2%E5%AE%98%E7%BD%91-%E9%85%92%E5%BA%97%E6%8E%A8%E8%8D%90&auid=561500514.1773496463&navt=n&npa=0&_tu=IA&gtm=45be63b1v884838642za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3X3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938469~116024733~117484252&apve=1&apvf=f&apvc=0&tids=AW-971189347&tid=AW-971189347&tft=1773496496179&tfd=22571",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "source": "fetch",
+        "timestamp": 1773496496179
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2Fsearch&scrsrc=www.googletagmanager.com&rnd=1529105590.1773496479&dt=%E4%B8%8A%E6%B5%B7-%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%85%92%E5%BA%97%E9%9B%86%E5%9B%A2%E5%AE%98%E7%BD%91-%E9%85%92%E5%BA%97%E6%8E%A8%E8%8D%90&auid=561500514.1773496463&navt=n&npa=0&_tu=IA&gtm=45be63b1v880526528za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3X3r5l1&dma=0&tag_exp=102015666~103116026~103200004~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=0&tids=AW-10820650235&tid=AW-10820650235&tft=1773496496180&tfd=22572",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "source": "fetch",
+        "timestamp": 1773496496180
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=13059cb8-7638-4fe9-89ec-870e2e1064c5",
+        "method": "POST",
+        "events": [
+          "web.webPageDetails.pageViews",
+          "web.webInteraction.linkClicks",
+          "web.webpagedetails.pageViews"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773496492627
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/collect?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=ebc45cd0-73b5-4b76-8e2c-33b85ab2acfb",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773496493410
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=35c0b0cf-e88f-406f-8183-7bc509141e2d",
+        "method": "POST",
+        "events": [
+          "web.webPageDetails.pageViews",
+          "web.webInteraction.linkClicks",
+          "web.webinteraction.linkClicks"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773496493411
+      }
+    ],
+    "aepRequestCount": 5,
+    "captureMethod": "console_intercept",
+    "elementInfo": {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "search-button",
+      "text": "查找酒店",
+      "href": "",
+      "width": 178,
+      "height": 48,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1"
+    },
+    "error": "clickID not captured — may not have been set by the site"
+  }
+]

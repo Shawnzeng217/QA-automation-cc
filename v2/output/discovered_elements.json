@@ -1,0 +1,95 @@
+[
+  {
+    "ref": 4,
+    "requirement": "Track click on Home Page \"Search Hotel\" Button",
+    "description": "Triggered when clicking Search.",
+    "agentRef": "@e10",
+    "snapshotText": "button \"查找酒店\" [ref=e10]",
+    "matches": [
+      {
+        "rank": 1,
+        "confidence": 0.99,
+        "selector": "button.search-button",
+        "textIdentifier": "查找酒店",
+        "reasoning": "Search Hotel Button = 查找酒店 button. Page has 2 instances (1 hidden, 1 visible at y=579). Use nth-match or text filter.",
+        "cssDetails": { "tag": "BUTTON", "class": "search-button", "visible": true, "y": 579 }
+      }
+    ],
+    "recommended": { "class": "button.search-button", "name": "查找酒店" },
+    "manualMatch": true
+  },
+  {
+    "ref": 6,
+    "requirement": "Track click on member enroll on homepage",
+    "description": "Triggered when clicking \"Become Member\".",
+    "agentRef": "@e12",
+    "snapshotText": "link \"成为会员\" [ref=e12]",
+    "matches": [
+      {
+        "rank": 1,
+        "confidence": 0.98,
+        "selector": ".join-button",
+        "textIdentifier": "成为会员",
+        "reasoning": "Become Member = 成为会员. Page has 18 .join-button elements (most are '了解详情'). Must filter by text '成为会员'.",
+        "cssDetails": { "tag": "A", "class": "join-button", "visible": true, "y": 882 }
+      }
+    ],
+    "recommended": { "class": ".join-button", "name": "成为会员" },
+    "manualMatch": true
+  },
+  {
+    "ref": 10,
+    "requirement": "Track click on explore more in the Top Destination home page gallery",
+    "description": "Triggered when clicking Explore more.",
+    "agentRef": "@e20",
+    "snapshotText": "link \"探索更多目的地\" [ref=e20]",
+    "matches": [
+      {
+        "rank": 1,
+        "confidence": 0.95,
+        "selector": "a.more-link",
+        "textIdentifier": "探索更多目的地",
+        "reasoning": "Explore more in Top Destination = 探索更多目的地 (NOT 更多权益 which is member benefits). Page has 6 a.more-link elements. MUST filter by text to avoid matching wrong element.",
+        "cssDetails": { "tag": "A", "class": "more-link", "visible": true, "y": 2322 }
+      },
+      {
+        "rank": 2,
+        "confidence": 0.15,
+        "selector": "a.more-link",
+        "textIdentifier": "更多权益",
+        "reasoning": "This is 'More Benefits' in the member section — WRONG match for this test case.",
+        "cssDetails": { "tag": "A", "class": "more-link", "visible": true, "y": 825 }
+      }
+    ],
+    "recommended": { "class": "a.more-link", "name": "探索更多目的地" },
+    "manualMatch": true,
+    "note": "Current aep-capture.js fails because nth-match fallback doesn't check text content"
+  },
+  {
+    "ref": 14,
+    "requirement": "Track click of wedding card on Home Page",
+    "description": "Triggered when clicking Wedding card on Home.",
+    "agentRef": "@e71",
+    "snapshotText": "link \"婚礼 婚礼 开启婚礼的永恒序章\" [ref=e71]",
+    "matches": [
+      {
+        "rank": 1,
+        "confidence": 0.97,
+        "selector": ".event-card",
+        "textIdentifier": "婚礼",
+        "reasoning": "Wedding card = 婚礼 event-card. Page has 4 .event-card (2 hidden, 2 visible: 婚礼 and 会议). Use text filter '婚礼' to distinguish.",
+        "cssDetails": { "tag": "ARTICLE", "class": "event-card", "visible": true, "y": 4186 }
+      },
+      {
+        "rank": 2,
+        "confidence": 0.05,
+        "selector": ".event-card",
+        "textIdentifier": "会议",
+        "reasoning": "This is the Meeting/Event card — WRONG match for wedding test case.",
+        "cssDetails": { "tag": "ARTICLE", "class": "event-card", "visible": true, "y": 4186 }
+      }
+    ],
+    "recommended": { "class": ".event-card", "name": "婚礼" },
+    "manualMatch": true
+  }
+]

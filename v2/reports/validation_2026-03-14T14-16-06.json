@@ -1,0 +1,1135 @@
+[
+  {
+    "ref": 9,
+    "section": "Home Page",
+    "requirement": "Track click on specific item in the Top Destination home page gallery",
+    "description": "Triggered when clicking a specific destination item.",
+    "eventType": "CLICK",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": true,
+    "diffs": [
+      {
+        "path": "click.clickID",
+        "match": true,
+        "expected": "Home > btn_Top destination : Card",
+        "actual": "Home > btn_Top destination : Card",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.language",
+        "match": true,
+        "expected": "zh-CN",
+        "actual": "zh-CN",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.brandCode",
+        "match": true,
+        "expected": "HI",
+        "actual": "HI",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.primaryCategory",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.pageType",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.siteName",
+        "match": true,
+        "expected": "HiltonChina",
+        "actual": "HiltonChina",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.version",
+        "match": true,
+        "expected": "index",
+        "actual": "index",
+        "comment": "Match"
+      },
+      {
+        "path": "global.property.propertyCode",
+        "match": true,
+        "expected": "{CTYHOCN}",
+        "actual": "SHAWAWA",
+        "comment": "Dynamic placeholder matched"
+      }
+    ],
+    "expected": {
+      "click": {
+        "clickID": "Home > btn_Top destination : Card"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "actual": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index",
+          "attributes": {}
+        },
+        "property": {
+          "propertyCode": "SHAWAWA",
+          "attributes": {}
+        }
+      },
+      "click": {
+        "clickID": "Home > btn_Top destination : Card"
+      },
+      "event": [],
+      "component": [],
+      "user": [],
+      "product": [],
+      "performance": {
+        "dns": null,
+        "tcp": 7650.200000017881,
+        "request": 5340.699999988079,
+        "response": 21174.600000023842,
+        "dom": 48.5,
+        "load": 0.5999999940395355,
+        "total": 40553.09999999404,
+        "timestamp": "2026-03-14T14:10:20.868Z"
+      },
+      "tmp": {
+        "eventList": ""
+      },
+      "videoTracking": {
+        "milestones": [],
+        "plays": [],
+        "pauses": [],
+        "completes": []
+      }
+    },
+    "aepRequests": [
+      {
+        "url": "https://edge.adobedc.net/ee/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=49ea5d4d-982e-422c-b0d3-4dafdab047d4",
+        "method": "POST",
+        "events": [
+          "web.webInteraction.linkClicks",
+          "web.webinteraction.linkClicks"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497436105
+      },
+      {
+        "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=1077932&time=1773497440247&li_adsId=19d78495-5800-46a0-a80a-c5f63fd859f7&url=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F",
+        "method": "GET",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497440251
+      },
+      {
+        "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=1077932&time=1773497440247&li_adsId=19d78495-5800-46a0-a80a-c5f63fd859f7&url=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&cookiesTest=true",
+        "method": "GET",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497441640
+      },
+      {
+        "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=1077932&time=1773497440247&li_adsId=19d78495-5800-46a0-a80a-c5f63fd859f7&url=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&cookiesTest=true&liSync=true",
+        "method": "GET",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497442756
+      }
+    ],
+    "aepRequestCount": 4,
+    "captureMethod": "console_intercept",
+    "elementInfo": {
+      "tag": "ARTICLE",
+      "id": "",
+      "className": "hotel-card card-source-pc",
+      "text": "上海外滩华尔道夫酒店地处外滩二号，位于外滩核心地带",
+      "href": "",
+      "width": 286,
+      "height": 332,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1"
+    },
+    "error": null
+  },
+  {
+    "ref": 10,
+    "section": "Home Page",
+    "requirement": "Track click on explore more in the Top Destination home page gallery",
+    "description": "Triggered when clicking Explore more.",
+    "eventType": "CLICK",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": false,
+    "diffs": [
+      {
+        "path": "click.clickID",
+        "match": false,
+        "expected": "Home > btn_Top destination : More",
+        "actual": "Home > btn_Honors benefit",
+        "comment": "Value mismatch"
+      },
+      {
+        "path": "global.page.language",
+        "match": true,
+        "expected": "zh-CN",
+        "actual": "zh-CN",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.brandCode",
+        "match": true,
+        "expected": "HI",
+        "actual": "HI",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.primaryCategory",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.pageType",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.siteName",
+        "match": true,
+        "expected": "HiltonChina",
+        "actual": "HiltonChina",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.version",
+        "match": true,
+        "expected": "index",
+        "actual": "index",
+        "comment": "Match"
+      }
+    ],
+    "expected": {
+      "click": {
+        "clickID": "Home > btn_Top destination : More"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "actual": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index",
+          "attributes": {}
+        },
+        "property": {
+          "propertyCode": "",
+          "attributes": {}
+        }
+      },
+      "click": {
+        "clickID": "Home > btn_Honors benefit"
+      },
+      "event": [],
+      "component": [],
+      "user": [],
+      "product": [],
+      "performance": {
+        "dns": null,
+        "tcp": 741,
+        "request": 606.5,
+        "response": 1980.2999999821186,
+        "dom": 22.19999998807907,
+        "load": 0.29999998211860657,
+        "total": 4323.399999976158,
+        "timestamp": "2026-03-14T14:11:03.956Z"
+      },
+      "tmp": {
+        "eventList": ""
+      },
+      "videoTracking": {
+        "milestones": [],
+        "plays": [],
+        "pauses": [],
+        "completes": []
+      }
+    },
+    "aepRequests": [
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/collect?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=2d7ea245-551e-4787-8cf4-9a7e4a796d11",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497484561
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=6e2c3d53-5a1f-45b4-b876-98325040368a",
+        "method": "POST",
+        "events": [
+          "web.webPageDetails.pageViews",
+          "web.webInteraction.linkClicks",
+          "web.webinteraction.linkClicks"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497484561
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=96386a70-14b4-4c3a-992d-9412a1c7e884",
+        "method": "POST",
+        "events": [
+          "web.webPageDetails.pageViews",
+          "web.webInteraction.linkClicks",
+          "web.webinteraction.linkClicks"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497486113
+      }
+    ],
+    "aepRequestCount": 3,
+    "captureMethod": "interceptor_satellite",
+    "elementInfo": {
+      "tag": "A",
+      "id": "",
+      "className": "more-link",
+      "text": "更多权益",
+      "href": "https://lls-uat.hilton.com.cn/zh-cn/member-benefits",
+      "width": 56,
+      "height": 16.09375,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1"
+    },
+    "error": null
+  },
+  {
+    "ref": 11,
+    "section": "Home Page",
+    "requirement": "Track click on specific item of Travel Inspiration on Home Page",
+    "description": "Triggered when clicking a Travel Inspiration link.",
+    "eventType": "CLICK",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": false,
+    "diffs": [
+      {
+        "path": "click.clickID",
+        "match": false,
+        "expected": "Home > btn_Travel inspiration",
+        "actual": "Home > btn_Wedding",
+        "comment": "Value mismatch"
+      },
+      {
+        "path": "global.page.language",
+        "match": true,
+        "expected": "zh-CN",
+        "actual": "zh-CN",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.brandCode",
+        "match": true,
+        "expected": "HI",
+        "actual": "HI",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.primaryCategory",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.pageType",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.siteName",
+        "match": true,
+        "expected": "HiltonChina",
+        "actual": "HiltonChina",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.version",
+        "match": true,
+        "expected": "index",
+        "actual": "index",
+        "comment": "Match"
+      }
+    ],
+    "expected": {
+      "click": {
+        "clickID": "Home > btn_Travel inspiration"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "actual": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index",
+          "attributes": {}
+        },
+        "property": {
+          "propertyCode": "",
+          "attributes": {}
+        }
+      },
+      "click": {
+        "clickID": "Home > btn_Wedding"
+      },
+      "event": [],
+      "component": [],
+      "user": [],
+      "product": [],
+      "performance": {
+        "dns": null,
+        "tcp": 0,
+        "request": 1558.800000011921,
+        "response": 2216.5999999940395,
+        "dom": 16.80000001192093,
+        "load": 0.4000000059604645,
+        "total": 5062.5,
+        "timestamp": "2026-03-14T14:11:48.868Z"
+      },
+      "tmp": {
+        "eventList": ""
+      },
+      "videoTracking": {
+        "milestones": [],
+        "plays": [],
+        "pauses": [],
+        "completes": []
+      }
+    },
+    "aepRequests": [
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/collect?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=05301c02-88f5-4b13-87c5-53ba91d08516",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497529247
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=b317364d-646e-4e3a-be1c-888885884332",
+        "method": "POST",
+        "events": [
+          "web.webPageDetails.pageViews",
+          "web.webInteraction.linkClicks",
+          "web.webinteraction.linkClicks"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497529249
+      }
+    ],
+    "aepRequestCount": 2,
+    "captureMethod": "interceptor_satellite",
+    "elementInfo": {
+      "tag": "DIV",
+      "id": "",
+      "className": "card-content",
+      "text": "婚礼开启婚礼的永恒序章",
+      "href": "",
+      "width": 320,
+      "height": 107,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1"
+    },
+    "error": null
+  },
+  {
+    "ref": 12,
+    "section": "Home Page",
+    "requirement": "Track click of the specific item in New Opening Gallery on Home Page",
+    "description": "Triggered when clicking “check details” on a hotel card.",
+    "eventType": "CLICK",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": true,
+    "diffs": [
+      {
+        "path": "click.clickID",
+        "match": true,
+        "expected": "Home > btn_New openings : Hotel card",
+        "actual": "Home > btn_New openings : Hotel card",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.language",
+        "match": true,
+        "expected": "zh-CN",
+        "actual": "zh-CN",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.brandCode",
+        "match": true,
+        "expected": "HI",
+        "actual": "HI",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.primaryCategory",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.pageType",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.siteName",
+        "match": true,
+        "expected": "HiltonChina",
+        "actual": "HiltonChina",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.version",
+        "match": true,
+        "expected": "index",
+        "actual": "index",
+        "comment": "Match"
+      },
+      {
+        "path": "global.property.propertyCode",
+        "match": true,
+        "expected": "{CTYHOCN}",
+        "actual": "SYXYBHX",
+        "comment": "Dynamic placeholder matched"
+      }
+    ],
+    "expected": {
+      "click": {
+        "clickID": "Home > btn_New openings : Hotel card"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "actual": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index",
+          "attributes": {}
+        },
+        "property": {
+          "propertyCode": "SYXYBHX",
+          "attributes": {}
+        }
+      },
+      "click": {
+        "clickID": "Home > btn_New openings : Hotel card"
+      },
+      "event": [],
+      "component": [],
+      "user": [],
+      "product": [],
+      "performance": {
+        "dns": null,
+        "tcp": 22849.79999998212,
+        "request": 6415.200000017881,
+        "response": 2503.5999999940395,
+        "dom": 19,
+        "load": 0.4000000059604645,
+        "total": 41533.40000000596,
+        "timestamp": "2026-03-14T14:13:10.033Z"
+      },
+      "tmp": {
+        "eventList": ""
+      },
+      "videoTracking": {
+        "milestones": [],
+        "plays": [],
+        "pauses": [],
+        "completes": []
+      }
+    },
+    "aepRequests": [
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/collect?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=bf9166d2-9a03-4bc9-b5cf-823a689f5af9",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497604562
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=ac82b5d6-c514-4a85-85e8-1deac3523ac5",
+        "method": "POST",
+        "events": [
+          "web.webPageDetails.pageViews",
+          "web.webInteraction.linkClicks",
+          "web.webinteraction.linkClicks"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497604562
+      }
+    ],
+    "aepRequestCount": 2,
+    "captureMethod": "interceptor_satellite",
+    "elementInfo": {
+      "tag": "A",
+      "id": "",
+      "className": "button detail-button",
+      "text": "查看详情",
+      "href": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SYXYBHX",
+      "width": 98,
+      "height": 36,
+      "display": "flex",
+      "visibility": "visible",
+      "opacity": "1"
+    },
+    "error": null
+  },
+  {
+    "ref": 13,
+    "section": "Home Page",
+    "requirement": "Track click of explore more in New Opening Gallery on Home Page",
+    "description": "Triggered when clicking Explore more in New Opening gallery.",
+    "eventType": "CLICK",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": true,
+    "diffs": [
+      {
+        "path": "click.clickID",
+        "match": true,
+        "expected": "Home > btn_New openings : Explore",
+        "actual": "Home > btn_New openings : Explore",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.language",
+        "match": true,
+        "expected": "zh-CN",
+        "actual": "zh-CN",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.brandCode",
+        "match": true,
+        "expected": "HI",
+        "actual": "HI",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.primaryCategory",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.pageType",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.siteName",
+        "match": true,
+        "expected": "HiltonChina",
+        "actual": "HiltonChina",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.version",
+        "match": true,
+        "expected": "index",
+        "actual": "index",
+        "comment": "Match"
+      }
+    ],
+    "expected": {
+      "click": {
+        "clickID": "Home > btn_New openings : Explore"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "actual": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index",
+          "attributes": {}
+        },
+        "property": {
+          "propertyCode": "",
+          "attributes": {}
+        }
+      },
+      "click": {
+        "clickID": "Home > btn_New openings : Explore"
+      },
+      "event": [],
+      "component": [],
+      "user": [],
+      "product": [],
+      "performance": {
+        "dns": null,
+        "tcp": 1136.199999988079,
+        "request": 1803.800000011921,
+        "response": 3732.7999999821186,
+        "dom": 24.899999976158142,
+        "load": 0.4000000059604645,
+        "total": 8938.800000011921,
+        "timestamp": "2026-03-14T14:13:52.770Z"
+      },
+      "tmp": {
+        "eventList": ""
+      },
+      "videoTracking": {
+        "milestones": [],
+        "plays": [],
+        "pauses": [],
+        "completes": []
+      }
+    },
+    "aepRequests": [
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/collect?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=bcd0f6f3-42a2-4faf-a204-9b752974f6fd",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497652104
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=3c8843e8-77f2-4d6e-899d-6edae5009ffa",
+        "method": "POST",
+        "events": [
+          "web.webPageDetails.pageViews",
+          "web.webInteraction.linkClicks",
+          "web.webinteraction.linkClicks"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497652107
+      }
+    ],
+    "aepRequestCount": 2,
+    "captureMethod": "interceptor_satellite",
+    "elementInfo": {
+      "tag": "A",
+      "id": "",
+      "className": "explore-button explore-button-pc explore-button-custom",
+      "text": "探索更多新酒店",
+      "href": "https://lls-uat.hilton.com.cn/zh-cn/campaign/new-openings",
+      "width": 160,
+      "height": 42,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1"
+    },
+    "error": null
+  },
+  {
+    "ref": 14,
+    "section": "Home Page",
+    "requirement": "Track click of wedding card on Home Page",
+    "description": "Triggered when clicking Wedding card on Home.",
+    "eventType": "CLICK",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": true,
+    "diffs": [
+      {
+        "path": "click.clickID",
+        "match": true,
+        "expected": "Home > btn_Wedding",
+        "actual": "Home > btn_Wedding",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.language",
+        "match": true,
+        "expected": "zh-CN",
+        "actual": "zh-CN",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.brandCode",
+        "match": true,
+        "expected": "HI",
+        "actual": "HI",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.primaryCategory",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.pageType",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.siteName",
+        "match": true,
+        "expected": "HiltonChina",
+        "actual": "HiltonChina",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.version",
+        "match": true,
+        "expected": "index",
+        "actual": "index",
+        "comment": "Match"
+      }
+    ],
+    "expected": {
+      "click": {
+        "clickID": "Home > btn_Wedding"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "actual": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index",
+          "attributes": {}
+        },
+        "property": {
+          "propertyCode": "",
+          "attributes": {}
+        }
+      },
+      "click": {
+        "clickID": "Home > btn_Wedding"
+      },
+      "event": [],
+      "component": [],
+      "user": [],
+      "product": [],
+      "performance": {
+        "dns": null,
+        "tcp": 1014.2999999821186,
+        "request": 862.2000000178814,
+        "response": 4405.399999976158,
+        "dom": 18.19999998807907,
+        "load": 0.19999998807907104,
+        "total": 7178.5,
+        "timestamp": "2026-03-14T14:14:38.500Z"
+      },
+      "tmp": {
+        "eventList": ""
+      },
+      "videoTracking": {
+        "milestones": [],
+        "plays": [],
+        "pauses": [],
+        "completes": []
+      }
+    },
+    "aepRequests": [
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/collect?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=c77db613-974c-400d-a4c7-61f0ed935f3c",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497699227
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=362e135f-383c-41bb-8d91-55dc1f724bd6",
+        "method": "POST",
+        "events": [
+          "web.webPageDetails.pageViews",
+          "web.webInteraction.linkClicks",
+          "web.webinteraction.linkClicks"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497699228
+      }
+    ],
+    "aepRequestCount": 2,
+    "captureMethod": "interceptor_satellite",
+    "elementInfo": {
+      "tag": "ARTICLE",
+      "id": "",
+      "className": "event-card",
+      "text": "婚礼开启婚礼的永恒序章",
+      "href": "",
+      "width": 352,
+      "height": 496,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1"
+    },
+    "error": null
+  },
+  {
+    "ref": 15,
+    "section": "Home Page",
+    "requirement": "Track click of event card on home page",
+    "description": "Triggered when clicking Event card on Home.",
+    "eventType": "CLICK",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": false,
+    "diffs": [
+      {
+        "path": "click.clickID",
+        "match": false,
+        "expected": "Home > btn_Event",
+        "actual": "Home > btn_Wedding",
+        "comment": "Value mismatch"
+      },
+      {
+        "path": "global.page.language",
+        "match": true,
+        "expected": "zh-CN",
+        "actual": "zh-CN",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.brandCode",
+        "match": true,
+        "expected": "HI",
+        "actual": "HI",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.primaryCategory",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.pageType",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.siteName",
+        "match": true,
+        "expected": "HiltonChina",
+        "actual": "HiltonChina",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.version",
+        "match": true,
+        "expected": "index",
+        "actual": "index",
+        "comment": "Match"
+      }
+    ],
+    "expected": {
+      "click": {
+        "clickID": "Home > btn_Event"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "actual": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index",
+          "attributes": {}
+        },
+        "property": {
+          "propertyCode": "",
+          "attributes": {}
+        }
+      },
+      "click": {
+        "clickID": "Home > btn_Wedding"
+      },
+      "event": [],
+      "component": [],
+      "user": [],
+      "product": [],
+      "performance": {
+        "dns": null,
+        "tcp": 3151.2000000178814,
+        "request": 949.9000000059605,
+        "response": 2861.7999999821186,
+        "dom": 19.19999998807907,
+        "load": 0.20000001788139343,
+        "total": 8283,
+        "timestamp": "2026-03-14T14:15:26.752Z"
+      },
+      "tmp": {
+        "eventList": ""
+      },
+      "videoTracking": {
+        "milestones": [],
+        "plays": [],
+        "pauses": [],
+        "completes": []
+      }
+    },
+    "aepRequests": [
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/collect?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=f781618b-cbc9-4f28-92f3-58c52a979be9",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497747035
+      },
+      {
+        "url": "https://edge.adobedc.net/ee/va6/v1/interact?configId=1cb55ea6-6430-482e-adf9-4f793729ee3e&requestId=96bb8ce2-1536-4138-a9e6-7ef310e83992",
+        "method": "POST",
+        "events": [
+          "web.webPageDetails.pageViews",
+          "web.webInteraction.linkClicks",
+          "web.webinteraction.linkClicks"
+        ],
+        "source": "puppeteer",
+        "timestamp": 1773497747038
+      }
+    ],
+    "aepRequestCount": 2,
+    "captureMethod": "interceptor_satellite",
+    "elementInfo": {
+      "tag": "ARTICLE",
+      "id": "",
+      "className": "event-card",
+      "text": "婚礼开启婚礼的永恒序章",
+      "href": "",
+      "width": 352,
+      "height": 496,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1"
+    },
+    "error": null
+  }
+]

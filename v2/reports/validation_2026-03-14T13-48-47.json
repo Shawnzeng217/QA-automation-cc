@@ -1,0 +1,41 @@
+[
+  {
+    "ref": 4,
+    "section": "Home Page",
+    "requirement": "Track click on Home Page \"Search Hotel\" Button",
+    "description": "Triggered when clicking Search.",
+    "eventType": "CLICK",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": false,
+    "diffs": [
+      {
+        "path": "(root)",
+        "match": false,
+        "expected": "object",
+        "actual": "null/undefined",
+        "comment": "No data captured"
+      }
+    ],
+    "expected": {
+      "click": {
+        "clickID": "Home > btn_Search hotel"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "actual": null,
+    "aepRequests": [],
+    "aepRequestCount": 0,
+    "captureMethod": "none",
+    "elementInfo": null,
+    "error": "Element not found (selectors: button.search-button, .button.search-button, name: \"查找酒店\")"
+  }
+]

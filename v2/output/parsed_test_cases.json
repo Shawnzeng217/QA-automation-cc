@@ -1,0 +1,931 @@
+[
+  {
+    "ref": 1,
+    "section": "Home Page",
+    "requirement": "Track every time user opens the Home Page",
+    "description": "Triggered on China LLS Home Page load.",
+    "implementNotes": "DCR: _satellite.track('brand_page')",
+    "expectedDataLayer": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "PAGEVIEW"
+  },
+  {
+    "ref": 2,
+    "section": "Navigation Pane",
+    "requirement": "Track clicks of top tags",
+    "description": "Triggered when clicking Top Destination / Brand Explorer / New Opening / Member Benefit / APP Download.",
+    "implementNotes": "DCR: _satellite.track('brand_click')\nUse lowercase + underscores for IDs\n\nex. {dynamic}\n\ntop_destinations\n\nbrand_explorer\n\nnew_openings\n\nmember_benefits\n\napp_download\n\n\n\nAlso, alter the pageType, primaryCategory, version accordingly if clicked on other pages (Search Details, Hotel Details, etc)\n\n\n\nE.g. Home Page\n\npageType: Home\n\nprimaryCategory: Home\n\nversion: index\n\nSearch Result\n\npageType: Search Results\n\nprimaryCategory: Search\n\nversion: search_results\n\nMembers benefit\n\npageType: Benefit\n\nprimaryCategory: Honors\n\nversion: Benefits\n\nCampaign\n\npageType: Campaign\n\nprimaryCategory: Offer\n\nversion: {dynamic}\n\nHotel Detail\n\npageType: Property\n\nprimaryCategory: Hotel\n\nversion: Hotel",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Navigator > btn_{dynamic}"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".nav-link"
+    ],
+    "cssClassRaw": "nav-link",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 3,
+    "section": "Home Page",
+    "requirement": "Track clicks of Home Page Banner",
+    "description": "Triggered when clicking banner items (after page load).",
+    "implementNotes": "DCR: _satellite.track('brand_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "btn_Banner"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".hero-carousel-img"
+    ],
+    "cssClassRaw": "hero-carousel-img",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 4,
+    "section": "Home Page",
+    "requirement": "Track click on Home Page \"Search Hotel\" Button",
+    "description": "Triggered when clicking Search.",
+    "implementNotes": "DCR: _satellite.track('brand_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Search hotel"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      "button.search-button",
+      ".button.search-button"
+    ],
+    "cssClassRaw": "button.search-button",
+    "name": "查找酒店",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 5,
+    "section": "Home Page",
+    "requirement": "Track click on show more member benefit \"Detailed Benefit\"",
+    "description": "Triggered when clicking more benefit.",
+    "implementNotes": "DCR: _satellite.track('brand_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Honors benefit"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".more-link"
+    ],
+    "cssClassRaw": "more-link",
+    "name": "更多权益",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 6,
+    "section": "Home Page",
+    "requirement": "Track click on member enroll on homepage",
+    "description": "Triggered when clicking “Become Member”.",
+    "implementNotes": "DCR: _satellite.track('brand_click')\nUse provided label: Home > btn_Enroll",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Enroll"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".join-button"
+    ],
+    "cssClassRaw": "join-button",
+    "name": "成为会员",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 7,
+    "section": "Home Page",
+    "requirement": "Track click on the campaign gallery on homepage",
+    "description": "Triggered when clicking a specific campaign item.",
+    "implementNotes": "DCR:_satellite.track('brand_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Campaign gallery"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".offer-card-wrapper"
+    ],
+    "cssClassRaw": "offer-card-wrapper",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 8,
+    "section": "Home Page",
+    "requirement": "Track click on explore selection of top destination in top destination home page gallery",
+    "description": "Triggered when clicking Explore Destination.",
+    "implementNotes": "DCR:_satellite.track('brand_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Top destination : Location"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".explore-button"
+    ],
+    "cssClassRaw": "explore-button",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 9,
+    "section": "Home Page",
+    "requirement": "Track click on specific item in the Top Destination home page gallery",
+    "description": "Triggered when clicking a specific destination item.",
+    "implementNotes": "DCR:_satellite.track('brand_click')\nInclude destination.code (e.g., CTYHOCN or campaign code)",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Top destination : Card"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".hotel-card.card-source-pc",
+      ".hotel-card",
+      ".card-source-pc"
+    ],
+    "cssClassRaw": "hotel-card card-source-pc",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 10,
+    "section": "Home Page",
+    "requirement": "Track click on explore more in the Top Destination home page gallery",
+    "description": "Triggered when clicking Explore more.",
+    "implementNotes": "DCR:_satellite.track('brand_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Top destination : More"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      "a.more-link",
+      ".a.more-link"
+    ],
+    "cssClassRaw": "a.more-link",
+    "name": "探索更多目的地",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 11,
+    "section": "Home Page",
+    "requirement": "Track click on specific item of Travel Inspiration on Home Page",
+    "description": "Triggered when clicking a Travel Inspiration link.",
+    "implementNotes": "DCR:_satellite.track('brand_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Travel inspiration"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".card-content.content-visibal"
+    ],
+    "cssClassRaw": "card-content.content-visibal",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 12,
+    "section": "Home Page",
+    "requirement": "Track click of the specific item in New Opening Gallery on Home Page",
+    "description": "Triggered when clicking “check details” on a hotel card.",
+    "implementNotes": "DCR:_satellite.track('brand_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_New openings : Hotel card"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      "a.button.detail-button",
+      ".a.button.detail-button"
+    ],
+    "cssClassRaw": "a.button.detail-button",
+    "name": "查看详情",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 13,
+    "section": "Home Page",
+    "requirement": "Track click of explore more in New Opening Gallery on Home Page",
+    "description": "Triggered when clicking Explore more in New Opening gallery.",
+    "implementNotes": "DCR:_satellite.track('brand_click')\nUse Home > btn_New openings : Explore as click ID",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_New openings : Explore"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      "a.explore-button explore-button-pc explore-button-custom",
+      ".a.explore-button.explore-button-pc.explore-button-custom",
+      ".a.explore-button",
+      ".explore-button-pc",
+      ".explore-button-custom"
+    ],
+    "cssClassRaw": "a.explore-button explore-button-pc explore-button-custom",
+    "name": "探索更多新酒店",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 14,
+    "section": "Home Page",
+    "requirement": "Track click of wedding card on Home Page",
+    "description": "Triggered when clicking Wedding card on Home.",
+    "implementNotes": "DCR:_satellite.track('brand_click')\nUse Home > btn_Wedding as the click ID;",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Wedding"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".event-card"
+    ],
+    "cssClassRaw": "event-card",
+    "name": "婚礼",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 15,
+    "section": "Home Page",
+    "requirement": "Track click of event card on home page",
+    "description": "Triggered when clicking Event card on Home.",
+    "implementNotes": "DCR:_satellite.track('brand_click')\nUse Home > btn_Event as the click ID;",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Home > btn_Event"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "cssSelectors": [
+      ".event-card"
+    ],
+    "cssClassRaw": "event-card",
+    "name": "会议",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 16,
+    "section": "Search List",
+    "requirement": "Track clicks of search hotel in Search List",
+    "description": "Triggered when clicking Search.",
+    "implementNotes": "DCR: _satellite.track('search_click')\nFor page, DCR is_satellite.track('{search_page}')\n\n\nNote: we might add search data in Phase II\n\n\n\nSample code as follows:\n  search: {\n    searchCity: \"Shanghai\",\n    searchState: \"Shanghai\", // blank if none\n    searchCountry: \"CN\",\n    searchDate: \"05172023:05242023:05272023:3:7\", // current:arrival:departure:nights:daysAhead\n    searchDetails: \"rm:2|ad:2|ch:0|arp\",      // criteria codes only (no default currency)\n    propertyResults: 128, // TOTAL results across all pages\n    searchResultList: \"aexmvhx,lftslhx,aexmdht,aexlahx,lftlahx,btrpahx,...\" // first 20 CTYHOCN in order\n  }",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Search Results > btn_Search_hotel"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Search",
+          "pageType": "Search Results",
+          "siteName": "HiltonChina",
+          "version": "search_results"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/search?keyword=%E4%B8%8A%E6%B5%B7",
+    "cssSelectors": [
+      "button.search-button",
+      ".button.search-button"
+    ],
+    "cssClassRaw": "button.search-button",
+    "name": "查找酒店",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 17,
+    "section": "Search List",
+    "requirement": "Track clicks of member enroll in Search List",
+    "description": "Triggered when clicking “Become Member”.",
+    "implementNotes": "DCR:_satellite.track('search_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Search Results > btn_Enroll"
+      },
+      "page": {
+        "category": {
+          "brand": "HI",
+          "primaryCategory": "Search",
+          "siteName": "HiltonChina",
+          "subCategory": "zh-CN:search_results"
+        },
+        "pageInfo": {
+          "language": "zh-CN",
+          "pageType": "Search Results",
+          "pageName": "HiltonChina:zh-CN:search_results",
+          "pageDetail1": ""
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/search?keyword=%E4%B8%8A%E6%B5%B7",
+    "cssSelectors": [
+      ".join-button"
+    ],
+    "cssClassRaw": "join-button",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 18,
+    "section": "Search List",
+    "requirement": "Track clicks of Hotel Details on Search List",
+    "description": "Triggered when clicking “check details” on a hotel card.",
+    "implementNotes": "DCR:_satellite.track('search_click')",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Search Results > btn_Hotel"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Search",
+          "pageType": "Search Results",
+          "siteName": "HiltonChina",
+          "version": "search_results"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/search?keyword=%E4%B8%8A%E6%B5%B7",
+    "cssSelectors": [
+      "button.detail-button",
+      ".button.detail-button"
+    ],
+    "cssClassRaw": "button.detail-button",
+    "name": "查看详情",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 19,
+    "section": "Campaign Page",
+    "requirement": "Track every time user opens Campaign Page",
+    "description": "Triggered when opened campaign page",
+    "implementNotes": "DCR:_satellite.track('brand_page??)\nDynamic campaign name in pageDetail1, eg. new-openings",
+    "expectedDataLayer": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Offer",
+          "pageType": "Campaign",
+          "siteName": "HiltonChina",
+          "version": "Campaign",
+          "pageDetail1": "{Dynamic}"
+        }
+      }
+    },
+    "url": "",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "PAGEVIEW"
+  },
+  {
+    "ref": 20,
+    "section": "Member Benefit",
+    "requirement": "Track every time user opens Honors Benefit Page",
+    "description": "Triggered when opened member benefits page",
+    "implementNotes": "DCR: _satellite.track('honors_page')",
+    "expectedDataLayer": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Honors",
+          "pageType": "Benefits",
+          "siteName": "HiltonChina",
+          "version": "Benefits"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/member-benefits",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "PAGEVIEW"
+  },
+  {
+    "ref": 21,
+    "section": "?Hotel Detail",
+    "requirement": "Track every time user opens the Hotel Detail Page",
+    "description": "Triggered on China LLS Hotel Detail Page loads",
+    "implementNotes": "DCR: _satellite.track('property page')",
+    "expectedDataLayer": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "PAGEVIEW"
+  },
+  {
+    "ref": 22,
+    "section": "?Hotel Detail?",
+    "requirement": "Track click on member enroll on hotel detail page",
+    "description": "Triggered when clicking “Become Member”.",
+    "implementNotes": "DCR: _satellite.track('property_click')\nTrack click: Hotel Detail > btn_Enroll",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_Enroll"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel",
+          "pageDetail1": ""
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA",
+    "cssSelectors": [
+      ".join-button"
+    ],
+    "cssClassRaw": "join-button",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 23,
+    "section": "?Hotel Detail?",
+    "requirement": "Track clicks of hotel guide tiles",
+    "description": "Triggered when clicking \nOverview, Special Offers, Transportation Guide, Dining, Facilities, Meetings & Banquets, Policies",
+    "implementNotes": "DCR: _satellite.track('property_click')\nTrack click: \nHotel Detail : Guide > {Dynamic}\nTile List:\nOverview\nSpecial Offers\nTransportation Guide\nDining, Facilities\nMeetings & Banquets\nPolicies",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_Guide : {Dynamic}"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel",
+          "pageDetail1": ""
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA",
+    "cssSelectors": [
+      ".hero-nav-item"
+    ],
+    "cssClassRaw": "hero-nav-item",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 24,
+    "section": "??Hotel Detail",
+    "requirement": "Track click on pictures or view detail btn at the top of hotel detail page",
+    "description": "Triggered when clicking on pictures or view detail btn at the top of hotel detail page",
+    "implementNotes": "DCR: _satellite.track('property_click')\nTrack click: Hotel Detail > btn_Gallery",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_Gallery"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel",
+          "pageDetail1": ""
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/hotels/SHAWAWA",
+    "cssSelectors": [
+      ".img-view-button"
+    ],
+    "cssClassRaw": "img-view-button",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 25,
+    "section": "??Hotel Detail",
+    "requirement": "Track click on 房型介绍",
+    "description": "Triggered when clicking on 房型介绍 room detail",
+    "implementNotes": "DCR:  _satellite.track('property_click')\nTrack click: Hotel Detail > btn_Room detail",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_Room detail"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel",
+          "pageDetail1": ""
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 26,
+    "section": "??Hotel Detail",
+    "requirement": "Track click on book now 立即预订",
+    "description": "Triggered when clicking on btn 立即预订 book now on hotel detail page or room detail page",
+    "implementNotes": "DCR:  _satellite.track('property_click')\nTrack click: Hotel Detail > btn_Book",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_Book"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel",
+          "pageDetail1": ""
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 27,
+    "section": "??Hotel Detail",
+    "requirement": "Track click on view rate plan",
+    "description": "Triggered when clicking on btn 查看房价 view rate plan",
+    "implementNotes": "DCR:  _satellite.track('property_click')\nTrack click: Hotel Detail > btn_Rate plan",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_Rate plan"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel",
+          "pageDetail1": ""
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 28,
+    "section": "??Hotel Detail",
+    "requirement": "Track click on F&B",
+    "description": "Triggered when clicking on cards on F&B section",
+    "implementNotes": "DCR:  _satellite.track('property_click')\nTrack click: Hotel Detail > btn_F&B",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_F&B"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 29,
+    "section": "?Hotel Detail",
+    "requirement": "Track click on facilities酒店设施",
+    "description": "Triggered when clicking on hotel facility card",
+    "implementNotes": "DCR:  _satellite.track('property_click')\nTrack click: Hotel Detail > btn_Facilities",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_Facilities"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 30,
+    "section": "?Hotel Detail",
+    "requirement": "Track click on wedding 婚宴 button on hotel detail page",
+    "description": "Triggered when clicking on wedding detail on hotel detail page",
+    "implementNotes": "DCR:  _satellite.track('property_click')\nTrack click: Hotel Detail > btn_Wedding",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_Wedding"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "CLICK"
+  },
+  {
+    "ref": 31,
+    "section": "?Hotel Detail",
+    "requirement": "Track click on event button on hotel detail page",
+    "description": "Triggered when clicking on event detail on hotel detail page",
+    "implementNotes": "DCR: _satellite.track('property_click')\nTrack click: Hotel Detail > btn_Event",
+    "expectedDataLayer": {
+      "click": {
+        "clickID": "Hotel Detail > btn_Event"
+      },
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "{Hotel Brand}",
+          "primaryCategory": "Hotel",
+          "pageType": "Property",
+          "siteName": "HiltonChina",
+          "version": "Hotel"
+        },
+        "property": {
+          "propertyCode": "{CTYHOCN}"
+        }
+      }
+    },
+    "url": "",
+    "cssSelectors": [],
+    "cssClassRaw": "",
+    "name": "",
+    "eventType": "CLICK"
+  }
+]

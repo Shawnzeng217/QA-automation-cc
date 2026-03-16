@@ -1,0 +1,18 @@
+{
+  "name": "webqa-aep-validator-v2",
+  "version": "2.0.0",
+  "description": "Adobe AEP Web SDK validation engine with robust click capture",
+  "main": "validate.js",
+  "type": "commonjs",
+  "scripts": {
+    "validate": "node validate.js",
+    "validate:headed": "HEADED=1 node validate.js",
+    "validate:ref": "node validate.js --ref"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "csv-parse": "^6.1.0",
+    "iconv-lite": "^0.7.2",
+    "puppeteer": "^24.39.0"
+  }
+}

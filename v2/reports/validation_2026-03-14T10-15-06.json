@@ -1,0 +1,243 @@
+[
+  {
+    "ref": 1,
+    "section": "Home Page",
+    "requirement": "Track every time user opens the Home Page",
+    "description": "Triggered on China LLS Home Page load.",
+    "eventType": "PAGEVIEW",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "pass": true,
+    "diffs": [
+      {
+        "path": "global.page.language",
+        "match": true,
+        "expected": "zh-CN",
+        "actual": "zh-CN",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.brandCode",
+        "match": true,
+        "expected": "HI",
+        "actual": "HI",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.primaryCategory",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.pageType",
+        "match": true,
+        "expected": "Home",
+        "actual": "Home",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.siteName",
+        "match": true,
+        "expected": "HiltonChina",
+        "actual": "HiltonChina",
+        "comment": "Match"
+      },
+      {
+        "path": "global.page.version",
+        "match": true,
+        "expected": "index",
+        "actual": "index",
+        "comment": "Match"
+      }
+    ],
+    "expected": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index"
+        }
+      }
+    },
+    "actual": {
+      "global": {
+        "page": {
+          "language": "zh-CN",
+          "brandCode": "HI",
+          "primaryCategory": "Home",
+          "pageType": "Home",
+          "siteName": "HiltonChina",
+          "version": "index",
+          "attributes": {}
+        },
+        "property": {
+          "propertyCode": "",
+          "attributes": {}
+        }
+      },
+      "click": {
+        "clickID": ""
+      },
+      "event": [],
+      "component": [],
+      "user": [],
+      "product": [],
+      "performance": {
+        "dns": null,
+        "tcp": 919.8999999761581,
+        "request": 3190.9000000059605,
+        "response": 2000.9000000059605,
+        "dom": 14.800000011920929,
+        "load": 1.0999999940395355,
+        "total": 22452.19999998808,
+        "timestamp": "2026-03-14T10:14:57.675Z"
+      },
+      "tmp": {
+        "eventList": ""
+      },
+      "videoTracking": {
+        "milestones": [],
+        "plays": [],
+        "pauses": [],
+        "completes": []
+      }
+    },
+    "aepRequests": [
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45be63b1h1v9181787425za200zd9181787425xec&gcs=G11-&gcd=13r3l3r3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=1&tids=AW-1005930085&tid=AW-1005930085&tft=1773483298812&tfd=23593",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483298814
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45be63b1h1v9224265910za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3r3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=0&tids=AW-993646837&tid=AW-993646837&tft=1773483299106&tfd=23888",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299108
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45be63b1h1za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3r3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938469~116024733~117484252&apve=1&apvf=f&apvc=0&tids=AW-949324871&tid=AW-949324871&tft=1773483299130&tfd=23912",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299132
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45be63b1h1za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3r3r5l1&dma=0&tag_exp=102015666~103116026~103200004~115616986~115938466~115938469~116024733~117484252&apve=1&apvf=f&apvc=0&tids=AW-995583242&tid=AW-995583242&tft=1773483299150&tfd=23931",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299151
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45be63b1h1v9207455820za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3r3r5l1&dma=0&tag_exp=103116026~103200004~115616985~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=0&tids=AW-753945958&tid=AW-753945958&tft=1773483299171&tfd=23952",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299171
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45fe63b1h1v9190251309za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3r3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=0&tids=DC-2391905&tid=DC-2391905&tft=1773483299387&tfd=24169",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299389
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&ep.user_data_mode=a&gtm=45fe63b1h1v9181640432za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3X3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=0&tids=DC-2013561&tid=DC-2013561&tft=1773483299724&tfd=24505",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299726
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45be63b1h1za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3X3r5l1&dma=0&tag_exp=103116026~103200004~104573694~115938466~115938468~116024733~116133312~117484252&apve=1&apvf=f&apvc=0&tids=AW-561719396&tid=AW-561719396&tft=1773483299751&tfd=24533",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299752
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45fe63b1h1v9181787276za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3X3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938469~116024733~117484252&apve=1&apvf=f&apvc=0&tids=DC-10267146&tid=DC-10267146&tft=1773483299822&tfd=24603",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299823
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45be63b1h1v880526528za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3X3r5l1&dma=0&tag_exp=103116026~103200004~115616986~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=0&tids=AW-10820650235~AW-316185015&tid=AW-10820650235&tft=1773483299850&tfd=24632",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299851
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45be63b1h1v884838642za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3X3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=0&tids=AW-971189347&tid=AW-971189347&tft=1773483299872&tfd=24653",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299873
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45be63b1h1za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3X3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=0&tids=AW-860832387&tid=AW-860832387&tft=1773483299942&tfd=24723",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299943
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&scrsrc=www.googletagmanager.com&rnd=726585033.1773483299&dt=%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%9B%86%E5%9B%A2-%E9%AB%98%E7%AB%AF%E9%85%92%E5%BA%97%E9%A2%84%E8%AE%A2-%E9%AB%98%E6%A1%A3%E9%85%92%E5%BA%97-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99&auid=1164490492.1773483299&navt=n&npa=0&gtm=45fe63b1h1v9181645324za200zb9181787425zd9181787425xec&gcs=G11-&gcd=13r3l3X3r5l1&dma=0&tag_exp=103116026~103200004~115938466~115938468~116024733~117484252&apve=1&apvf=f&apvc=0&tids=DC-5481501&tid=DC-5481501&tft=1773483299950&tfd=24732",
+        "method": "POST",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483299951
+      },
+      {
+        "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=1077932&time=1773483304401&li_adsId=d77d35ee-372d-46a4-ba6d-97680558b53d&url=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F",
+        "method": "GET",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483304406
+      },
+      {
+        "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=1077932&time=1773483304401&li_adsId=d77d35ee-372d-46a4-ba6d-97680558b53d&url=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&cookiesTest=true",
+        "method": "GET",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483305198
+      },
+      {
+        "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=1077932&time=1773483304401&li_adsId=d77d35ee-372d-46a4-ba6d-97680558b53d&url=https%3A%2F%2Flls-uat.hilton.com.cn%2Fzh-cn%2F&cookiesTest=true&liSync=true",
+        "method": "GET",
+        "events": [
+          "no_body"
+        ],
+        "timestamp": 1773483306051
+      }
+    ],
+    "aepRequestCount": 16,
+    "captureMethod": "pageview_direct",
+    "error": null
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "ref": 4,
+    "section": "Home Page",
+    "requirement": "Track click on Home Page \"Search Hotel\" Button",
+    "description": "Triggered when clicking Search.",
+    "implementNotes": "DCR: _satellite.track('brand_click')",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "eventType": "CLICK",
+    "manualClass": "button.search-button",
+    "manualName": "查找酒店",
+    "snapshotFile": "/Users/shawn/Downloads/Claude code test1/WebQA-element-Copilot/v2/output/snapshot_lls_uat_hilton_com_cn_zh_cn_.txt",
+    "screenshotFile": "/Users/shawn/Downloads/Claude code test1/WebQA-element-Copilot/v2/output/screenshots/lls_uat_hilton_com_cn_zh_cn__annotated.png",
+    "elementCount": 136
+  },
+  {
+    "ref": 6,
+    "section": "Home Page",
+    "requirement": "Track click on member enroll on homepage",
+    "description": "Triggered when clicking “Become Member”.",
+    "implementNotes": "DCR: _satellite.track('brand_click')\nUse provided label: Home > btn_Enroll",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "eventType": "CLICK",
+    "manualClass": "join-button",
+    "manualName": "成为会员",
+    "snapshotFile": "/Users/shawn/Downloads/Claude code test1/WebQA-element-Copilot/v2/output/snapshot_lls_uat_hilton_com_cn_zh_cn_.txt",
+    "screenshotFile": "/Users/shawn/Downloads/Claude code test1/WebQA-element-Copilot/v2/output/screenshots/lls_uat_hilton_com_cn_zh_cn__annotated.png",
+    "elementCount": 136
+  },
+  {
+    "ref": 10,
+    "section": "Home Page",
+    "requirement": "Track click on explore more in the Top Destination home page gallery",
+    "description": "Triggered when clicking Explore more.",
+    "implementNotes": "DCR:_satellite.track('brand_click')",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "eventType": "CLICK",
+    "manualClass": "a.more-link",
+    "manualName": "探索更多目的地",
+    "snapshotFile": "/Users/shawn/Downloads/Claude code test1/WebQA-element-Copilot/v2/output/snapshot_lls_uat_hilton_com_cn_zh_cn_.txt",
+    "screenshotFile": "/Users/shawn/Downloads/Claude code test1/WebQA-element-Copilot/v2/output/screenshots/lls_uat_hilton_com_cn_zh_cn__annotated.png",
+    "elementCount": 136
+  },
+  {
+    "ref": 14,
+    "section": "Home Page",
+    "requirement": "Track click of wedding card on Home Page",
+    "description": "Triggered when clicking Wedding card on Home.",
+    "implementNotes": "DCR:_satellite.track('brand_click')\nUse Home > btn_Wedding as the click ID;",
+    "url": "https://lls-uat.hilton.com.cn/zh-cn/",
+    "eventType": "CLICK",
+    "manualClass": "event-card",
+    "manualName": "婚礼",
+    "snapshotFile": "/Users/shawn/Downloads/Claude code test1/WebQA-element-Copilot/v2/output/snapshot_lls_uat_hilton_com_cn_zh_cn_.txt",
+    "screenshotFile": "/Users/shawn/Downloads/Claude code test1/WebQA-element-Copilot/v2/output/screenshots/lls_uat_hilton_com_cn_zh_cn__annotated.png",
+    "elementCount": 136
+  }
+]
